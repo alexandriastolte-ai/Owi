@@ -234,4 +234,23 @@ This list itself is a useful index of what exists **outside** the 82-page State 
 
 ---
 
-*Prepared from `criminal-case/master-consultation-brief.md` and the complete 82-page exhibit transcription log. Cross-reference `criminal-case/consolidated-defense-strategy.md` Parts IX–X for how these findings translate into the merged motion strategy.*
+## JULY 2026 SUPPLEMENT — New Materials Received After the Original Verification Pass
+
+Received July 25, 2026: web-corroboration research (`investigation-research.md`), a consolidated research file (`consolidated-research-file.md`), and uncertified transcripts of two recorded calls (`call-transcripts.md`). Impact on the findings above:
+
+| Item | Status | Effect on prior findings |
+| --- | --- | --- |
+| Det. Sgt. Trippe resigned 7/10/2026; ISP investigating an unnamed Steuben County "public official," referred to a special prosecutor | **UNABLE TO VERIFY (reported; connection to Trippe inferential)** | New potential impeachment material for the warrant affiant. ISP has not named its subject; the cited news reports were not independently re-verified in this review. Confirm before any filing use. |
+| Parkview Health System prior HHS OCR enforcement — $800,000 settlement + corrective action plan (2014) | **CONFIRMED (consistent with the public HHS enforcement record)** | Strengthens the Section VI HIPAA context and the parallel OCR complaint; does not change any suppression-analysis finding. |
+| Stolte's recorded account: unconscious at scene, woke in ambulance, told medical staff she had "ingested a drug" for treatment purposes; no independent memory of it | **Stolte's own statement (party account, not documentary)** | Bears directly on Section IV's confirmed finding that the warrant affidavit credits her with "multiple statements during transport" despite contemporaneous unable-to-communicate descriptions. Her account makes a "no statements occurred" argument untenable; the viable framing is treatment-purpose/compromised-state + double-hearsay relay (see strategy doc V.4 caution and Part IX item 9). |
+| Stolte's recorded distinction: "I had drugs in my system. I didn't say I had drugs in my vehicle" | **Stolte's own statement** | Consistent with the CONFIRMED finding that the motorcycle-search component of the tip was disproven (img_069); supports the Gates reliability argument without altering any documentary finding. |
+| "Amy Smith out of Fremont... the only medical staff listed on my police report" (recorded calls) | **Still UNABLE TO VERIFY from documents** | Restates the same inference flagged in Sections IV/VI/XI. No new documentary confirmation; the caution against naming Smith in filings stands. |
+| Venzke's phone mount allegedly in back seat, "stuffed into the door" (Recording 2) | **UNABLE TO VERIFY** | New allegation; no exhibit page addresses the phone's in-car position. Potential source: scene photos/body cam (both on the outstanding discovery list). |
+| MyAccident.org lists accident date as Sep 15, 2025 | **CONTRADICTED by exhibits** | The CAD dispatch log (img_005/077 — call received 22:11:20 on 09/16/25; occurrence window 22:10:51–22:13:17) definitively establishes September 16. Aggregator error; disregard. |
+| Consolidated research file names Travis B. Musser as Prosecuting Attorney | **CONFIRMED (matches img_058/063)** | Reinforces the Section I open question about the Brief's naming of Tracy R. Quinn — re-confirm who signed the Information (img_001) before filings name the prosecutor. |
+| Recording 1 refers to "my public defender, Lisa Hannah" | **In tension with the Brief (Section 1.2)** | The Brief lists McNaughton as the public defender and Hanna-Weis as first *private* counsel. Likely loose phrasing on the call; reconcile the representation timeline before it is recited anywhere. |
+| EMS compliance official (Delisha Walsh) said she would "start an investigation" (Recording 2) | **Stolte's recording (uncertified)** | If an EMS internal investigation was opened, its records are a new discovery/preservation target for both matters. Follow up in writing. |
+
+---
+
+*Prepared from `criminal-case/master-consultation-brief.md` and the complete 82-page exhibit transcription log; supplemented July 25, 2026 with the materials above. Cross-reference `criminal-case/consolidated-defense-strategy.md` Parts IX–X for how these findings translate into the merged motion strategy.*
